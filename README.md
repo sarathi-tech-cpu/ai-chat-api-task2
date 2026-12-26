@@ -12,3 +12,5 @@ A FastAPI-based AI chat backend with PostgreSQL persistence, session isolation, 
 1. Install dependencies:
    ```powershell
    pip install fastapi uvicorn sqlalchemy psycopg2-binary python-dotenv openai pytest pytest-cov httpx
+## Test Coverage
+- 7 passed, **89% coverage**
